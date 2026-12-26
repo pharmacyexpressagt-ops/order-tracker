@@ -1,0 +1,10 @@
+{
+  "name": "order-tracker-sync",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hourly Gmail report sync for Pharmacy Express order tracker",
+  "dependencies": {
+    "firebase-admin": "^12.0.0",
+    "xlsx": "^0.18.5"
+  }
+}
